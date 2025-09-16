@@ -17,7 +17,7 @@ if __name__ == "__main__":
 
         response = requests.get(url, headers=headers)
         if (response.status_code != 200):
-            print("unable to connect to url\n")
+            print(f"unable to connect to url (error code {response.status_code})\n")
             exit(-1)
 
         soup = BeautifulSoup(response.text, 'html.parser')
